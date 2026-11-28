@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f8f3eb" />
+  <title>Wedding Invitation | YOUR BRAND</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="music-control" id="musicControl" aria-label="Toggle music">♫</div>
+  <audio id="bgMusic" loop></audio>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="ornament top">❧</div>
+      <p class="eyebrow" id="brandName">YOUR BRAND · WEDDING INVITATIONS</p>
+      <div class="monogram" id="monogram">R <span>&</span> P</div>
+      <p class="invite-line">Together with their families</p>
+      <p class="invite-line">joyfully invite you to celebrate</p>
+      <h1><span id="brideName">Bride Name</span><small>&</small><span id="groomName">Groom Name</span></h1>
+      <p class="date" id="heroDate">Sunday · 20 December 2026</p>
+      <button class="primary-btn" id="openInvite">Open Invitation <span>↓</span></button>
+      <div class="ornament bottom">❧</div>
+      <div class="scroll-note">SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="intro reveal">
+      <p class="eyebrow">A NEW CHAPTER BEGINS</p>
+      <h2>Two hearts, one beautiful journey.</h2>
+      <p class="body-copy">With the blessings of our families and the love of our dear ones, we invite you to be part of our special day.</p>
+      <div class="flourish">✦ ❧ ✦</div>
+    </section>
+
+    <section class="couple reveal">
+      <div class="section-heading"><p class="eyebrow">THE COUPLE</p><h2>Made for each other</h2></div>
+      <div class="couple-grid">
+        <article class="person">
+          <div class="portrait"><img id="bridePhoto" src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=900&q=85" alt="Bride portrait"></div>
+          <h3 id="brideName2">Bride Name</h3><p class="role">THE BRIDE</p>
+        </article>
+        <div class="ampersand">&</div>
+        <article class="person">
+          <div class="portrait"><img id="groomPhoto" src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&fit=crop&w=900&q=85" alt="Groom portrait"></div>
+          <h3 id="groomName2">Groom Name</h3><p class="role">THE GROOM</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="events reveal">
+      <div class="section-heading"><p class="eyebrow">SAVE THE DATE</p><h2>Wedding Celebrations</h2><p class="body-copy">Your presence will make our celebrations even more special.</p></div>
+      <div class="event-list" id="eventList"></div>
+    </section>
+
+    <section class="countdown reveal">
+      <p class="eyebrow">THE COUNTDOWN BEGINS</p><h2>Until we say “I do”</h2>
+      <div class="timer">
+        <div><strong id="days">00</strong><span>DAYS</span></div>
+        <div><strong id="hours">00</strong><span>HOURS</span></div>
+        <div><strong id="minutes">00</strong><span>MINUTES</span></div>
+        <div><strong id="seconds">00</strong><span>SECONDS</span></div>
+      </div>
+    </section>
+
+    <section class="venue reveal">
+      <p class="eyebrow">WHERE TO CELEBRATE</p><h2>Join us at the venue</h2>
+      <h3 id="venueName">Wedding Venue</h3><p id="venueAddress">Full venue address, city</p>
+      <a class="outline-btn" id="mapLink" target="_blank" rel="noopener">View on Google Maps ↗</a>
+    </section>
+
+    <section class="rsvp reveal">
+      <p class="eyebrow">KINDLY RESPOND</p><h2>Will you join us?</h2>
+      <p class="body-copy">We would be delighted to celebrate this special day with you.</p>
+      <a class="primary-btn" id="rsvpLink" target="_blank" rel="noopener">Confirm on WhatsApp ↗</a>
+    </section>
+
+    <footer>
+      <div class="footer-mark" id="footerNames">Bride & Groom</div>
+      <p>Made with love by <strong id="footerBrand">YOUR BRAND</strong></p>
+      <p class="small">A celebration of love, family and forever.</p>
+    </footer>
+  </main>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
